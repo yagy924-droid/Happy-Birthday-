@@ -1,16 +1,14 @@
 
 /* =====================================================
-   EDIT YOUR CONTENT HERE – everything personal is below
+   EDIT YOUR CONTENT HERE
    ===================================================== */
 
 const CONFIG = {
   story: [
-    "Hi my love. I made this little world because some feelings are too big for a card.",
-    "Every page holds a piece of us: the laughs, the quiet moments, the days I never want to forget.",
-    "Take your time. Today is all about you."
+    "Happy birthday meriiii betiiiii hyeeeeee yrrrrrrrrr annnnnnnnnnnnnnnn Im soooooOoooOOO happpyyy yrrrr aaj meriii pyari si betiii ka birthday h yrrrrr ik aap kho ge hddd aacha lga janna bu yrrr ni h aacha itna ye to kch bhi ni h betaaa merko aapke lie jo krna h jo aap deserve krte ho ye to uska 0.1% bhi ni h. I really loveee you soo much merriii betiii merii jannnn mene PAnda mwahhhhhhhhh."
   ],
 
-  storySign: "– Your Name ♡",
+  storySign: "– Your Hubby ♡",
 
   photos: [
     { src: "photos/photo1.jpg" },
@@ -23,9 +21,9 @@ const CONFIG = {
     { src: "photos/photo8.jpg" }
   ],
 
-  letter: "My dearest,\n\nI never know how to say everything I feel out loud, so I wrote it here.\n\nThank you for being patient with me, for laughing at my jokes, and for making ordinary days feel like little celebrations.\n\nReplace this with your own heartfelt words. Write as if she is sitting right beside you.\n\nHappy birthday, my love.",
+  letter: "Happy birthday meriiii betiiiii hyeeeeee yrrrrrrrrr annnnnnnnnnnnnnnn Im soooooOoooOOO happpyyy yrrrr aaj meriii pyari si betiii ka birthday h yrrrrr ik aap kho ge hddd aacha lga janna bu yrrr ni h aacha itna ye to kch bhi ni h betaaa merko aapke lie jo krna h jo aap deserve krte ho ye to uska 0.1% bhi ni h. I really loveee you soo much merriii betiii merii jannnn mene PAnda mwahhhhhhhhh.",
 
-  signature: "Forever yours, Your Name ♡",
+  signature: "Your Hubby ♡",
 
   finale: "You are my favourite person, my safest place, my happiest thought.\nI love you more than this little scrapbook could ever say."
 };
@@ -40,7 +38,6 @@ const CONFIG = {
 
   const $ = (s) => document.querySelector(s);
   const $$ = (s) => [...document.querySelectorAll(s)];
-
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const make = (tag, cls, html) => {
@@ -52,17 +49,12 @@ const CONFIG = {
 
   const rot = (n) => (Math.random() * n * 2 - n).toFixed(1) + 'deg';
 
-
   /* ---------- Render content ---------- */
 
   $('#storyText').innerHTML = CONFIG.story.map((p) => `<p>${p}</p>`).join('');
-
   $('#storySign').textContent = CONFIG.storySign;
   $('#signature').textContent = CONFIG.signature;
   $('#finalText').textContent = CONFIG.finale;
-
-
-  // Photo or friendly placeholder if the file is missing
 
   function placeholder(src) {
     return make('div', 'ph', `<span>♡</span><b>Add your photo here</b><small>${src}</small>`);
@@ -76,21 +68,17 @@ const CONFIG = {
     return img;
   }
 
-
   const grid = $('#grid');
 
   CONFIG.photos.forEach((p, i) => {
     const f = make('figure', 'pol reveal');
-
     f.tabIndex = 0;
     f.setAttribute('role', 'button');
     f.setAttribute('aria-label', 'Open photo ' + (i + 1));
-
     f.style.setProperty('--r', rot(4));
 
     const frame = make('div', 'frame');
     frame.appendChild(media(p));
-
     f.append(frame);
 
     f.onclick = () => openLb(i);
@@ -105,7 +93,6 @@ const CONFIG = {
     grid.appendChild(f);
   });
 
-
   /* ---------- Lightbox ---------- */
 
   const lb = $('#lb');
@@ -119,12 +106,9 @@ const CONFIG = {
   function openLb(i) {
     cur = i;
     lastFocus = document.activeElement;
-
     showLb();
-
     lb.classList.add('show');
     document.body.classList.add('locked');
-
     $('#lbClose').focus();
   }
 
@@ -159,7 +143,6 @@ const CONFIG = {
     else if (e.key === 'ArrowRight') step(1);
   });
 
-
   /* ---------- Reveal on scroll ---------- */
 
   const io = new IntersectionObserver((es) =>
@@ -180,7 +163,6 @@ const CONFIG = {
 
   watch();
 
-
   /* ---------- Intro → main ---------- */
 
   const intro = $('#intro');
@@ -194,18 +176,14 @@ const CONFIG = {
     setTimeout(() => {
       intro.classList.add('hidden');
       main.hidden = false;
-
       watch();
 
       document.body.classList.remove('locked');
-
       scrollTo({ top: 0, behavior: 'instant' });
 
       requestAnimationFrame(() => main.classList.add('show'));
-
     }, reduce ? 300 : 1700);
   };
-
 
   /* ---------- Letter (open + typewriter) ---------- */
 
@@ -228,13 +206,11 @@ const CONFIG = {
 
     lEnv.classList.add('open');
     sheet.classList.add('open');
-
     $('#letterHint').textContent = 'Tap the letter to read it faster';
 
     const my = ++run;
     const txt = CONFIG.letter;
     let i = 0;
-
     typing = true;
 
     if (reduce) return finishLetter();
@@ -249,7 +225,6 @@ const CONFIG = {
       } else {
         finishLetter();
       }
-
     }, 1000);
   };
 
@@ -260,16 +235,12 @@ const CONFIG = {
   function resetLetter() {
     run++;
     typing = false;
-
     lEnv.classList.remove('open');
     sheet.classList.remove('open');
-
     lText.textContent = '';
     sig.classList.remove('show');
-
     $('#letterHint').textContent = 'Tap the envelope to open';
   }
-
 
   /* ---------- Music (never autoplays) ---------- */
 
@@ -311,15 +282,12 @@ const CONFIG = {
 
   mb.onclick = () => {
     au.muted = !au.muted;
-
     mb.textContent = au.muted ? '🔇' : '🔊';
-
     mb.setAttribute(
       'aria-label',
       au.muted ? 'Unmute music' : 'Mute music'
     );
   };
-
 
   /* ---------- Floating hearts ---------- */
 
@@ -334,18 +302,15 @@ const CONFIG = {
       `animation-duration:${8 + Math.random() * 6}s`;
 
     document.body.appendChild(h);
-
     h.onanimationend = () => h.remove();
   }
 
   setInterval(heart, 1200);
 
-
   /* ---------- Cursor trail (desktop only) ---------- */
 
   if (matchMedia('(pointer:fine)').matches && !reduce) {
     const d = make('div', 'cur', '♥');
-
     document.body.appendChild(d);
 
     let x = 0, y = 0, tx = 0, ty = 0, last = 0;
@@ -355,18 +320,14 @@ const CONFIG = {
       ty = e.clientY;
 
       const n = Date.now();
-
       if (n - last < 160) return;
-
       last = n;
 
       const s = make('span', 'spark', '♡');
-
       s.style.left = tx + 'px';
       s.style.top = ty + 'px';
 
       document.body.appendChild(s);
-
       s.onanimationend = () => s.remove();
     });
 
@@ -375,11 +336,9 @@ const CONFIG = {
       y += (ty - y) * .15;
 
       d.style.transform = `translate(${x}px,${y}px)`;
-
       requestAnimationFrame(loop);
     })();
   }
-
 
   /* ---------- Confetti ---------- */
 
@@ -410,9 +369,7 @@ const CONFIG = {
       cx.translate(p.x, p.y);
       cx.rotate(p.r);
       cx.fillStyle = p.c;
-
       cx.fillRect(-p.s / 2, -p.s / 3, p.s, p.s * .6);
-
       cx.restore();
     });
 
@@ -447,7 +404,6 @@ const CONFIG = {
     if (!raf) frame();
   }
 
-
   /* ---------- Finale ---------- */
 
   let celebrated = false;
@@ -456,7 +412,6 @@ const CONFIG = {
     es.forEach((e) => {
       if (e.isIntersecting && !celebrated) {
         celebrated = true;
-
         confetti();
 
         for (let i = 0; i < 10; i++) {
@@ -467,15 +422,12 @@ const CONFIG = {
     { threshold: .5 }
   ).observe($('#finale'));
 
-
   $('#replay').onclick = () => {
     main.classList.remove('show');
 
     setTimeout(() => {
       main.hidden = true;
-
       resetLetter();
-
       celebrated = false;
       parts = [];
 
@@ -483,15 +435,12 @@ const CONFIG = {
       au.currentTime = 0;
 
       $('#introEnv').classList.remove('open');
-
       openBtn.disabled = false;
 
       intro.classList.remove('hidden');
-
       document.body.classList.add('locked');
 
       scrollTo({ top: 0, behavior: 'instant' });
-
     }, 900);
   };
 
