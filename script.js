@@ -21,9 +21,21 @@ const CONFIG = {
     { src: "photos/photo8.jpg" }
   ],
 
-  letter: "Happy birthday meriiii betiiiii hyeeeeee yrrrrrrrrr annnnnnnnnnnnnnnn Im soooooOoooOOO happpyyy yrrrr aaj meriii pyari si betiii ka birthday h yrrrrr ik aap kho ge hddd aacha lga janna bu yrrr ni h aacha itna ye to kch bhi ni h betaaa merko aapke lie jo krna h jo aap deserve krte ho ye to uska 0.1% bhi ni h. I really loveee you soo much merriii betiii merii jannnn mene PAnda mwahhhhhhhhh.",
+  letter: `Hloooo,kaise ho Sarkar annnnnnnnnnnnnn I missss you aapko pta h hddd yaddi aali h aapki yrrr,
+aacha suno na yrrrrrrrr aaj to ji merii laddo ranni ka Birthday h ji innniii khusi bilkul hdddd
+ho li h yrrrr merko the best day of my lifeeee mwahhhhhhhhhhhh inni sariii kissi inni sariiiiii
+huggggg bilkul aapni chati ke ksss ke chipkane ka mnnn krr rha h yrr aapko I wish yrrrr sath hotee
+But aapki ksm betaaa ye last birthday h aaise jo alag alag rh ke celebrate krna pdd rha h
+next se sath hoe ge papa betiiii mwahhhhhhhhhhh.
 
-  signature: "Your Hubby ♡",
+Oyeeeee menaaa panda meriii shuggi gift kaisa lga ji aapko vaise aapne phle hi bta dia me surprise
+rhne kha deeta hu pet me tikti hi ni koi baat mere aapke samne hehehe soiiii.
+
+I really loveeee youuu yrrrr and schi hdd yaddi aali h aapki bilkul hdddddd🥺.
+Happyy Birthday again meriii betiii hmesa khus rho aap merii jann ho yrrr aap aapke binaa kch ni h
+meraaaa me bss aapka hu bss aapka and hmesa bss aapka rhu ga mwahhhhhhhhhhhhhhhh 😘😘.`,
+
+  signature: "Forever yours ❤️",
 
   finale: "You are my favourite person, my safest place, my happiest thought.\nI love you more than this little scrapbook could ever say."
 };
