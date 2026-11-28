@@ -17,7 +17,6 @@ const CONFIG = {
   { src: "photos/photo6.jpg" },
   { src: "photos/photo7.jpg" },
   { src: "photos/photo8.jpg" },
-  { src: "photos/photo9.jpg" }
 ],
   letter: "My dearest,\n\nI never know how to say everything I feel out loud, so I wrote it here.\n\nThank you for being patient with me, for laughing at my jokes, and for making ordinary days feel like little celebrations.\n\nReplace this with your own heartfelt words. Write as if she is sitting right beside you.\n\nHappy birthday, my love.",
   signature: "Forever yours, Your Name ♡",
