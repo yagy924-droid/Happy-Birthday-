@@ -4,7 +4,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f3d6d2">
   <title>A Little World Made Just For You</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,20 +18,20 @@
 
   <!-- INTRO PAGE -->
   <section id="intro">
-
     <h1>Happieest Birthday Meriiii Jannnnn ♡</h1>
 
-    <button class="env" id="introEnv" type="button" aria-label="Birthday envelope">
-      <span class="note">♡</span>
+    <p class="sub">
+      Every little memory has a story, and this one is ours.
+    </p>
+
+    <button class="env" id="introEnv" aria-label="Birthday envelope">
       <span class="flap"></span>
+      <span class="note">♡</span>
       <span class="front"></span>
       <span class="seal">♥</span>
     </button>
 
-    <button class="btn" id="openBtn">
-      Open Your Surprise
-    </button>
-
+    <button class="btn" id="openBtn">Open Your Surprise</button>
   </section>
 
 
@@ -42,18 +41,12 @@
     <!-- STORY SECTION -->
     <section class="sec reveal">
 
-      <div class="kicker">A little story of us</div>
-
-      <h2>Our Beautiful Memories</h2>
-
-      <p class="sub">
-        Every little memory has a story.
-      </p>
+      <p class="kicker">From your Hubby 😘</p>
 
       <div class="wrap tape">
         <div class="paper torn float">
           <div id="storyText"></div>
-          <p id="storySign" class="hand"></p>
+          <p class="hand" id="storySign"></p>
         </div>
       </div>
 
@@ -63,41 +56,31 @@
     <!-- PHOTO GALLERY -->
     <section class="sec wide">
 
-      <div class="reveal">
-        <div class="kicker">Captured moments</div>
-        <h2>Our Little Gallery</h2>
-        <p class="sub">Little moments, forever memories ♡</p>
-      </div>
-
       <div class="grid" id="grid"></div>
 
     </section>
 
 
     <!-- LETTER SECTION -->
-    <section class="sec">
+    <section class="sec reveal">
 
-      <div class="reveal">
-        <div class="kicker">A letter for you</div>
-        <h2>Something From My Heart</h2>
-        <p class="sub">A few words just for you ♡</p>
-      </div>
+      <p class="kicker">A little letter for you</p>
+      <h2>Words From My Heart</h2>
+      <p class="sub">Something special is waiting inside ♡</p>
 
-      <button class="env" id="letterEnv" type="button" aria-label="Open birthday letter">
-        <span class="note">♡</span>
+      <button class="env" id="letterEnv" aria-label="Open your letter">
         <span class="flap"></span>
+        <span class="note">💌</span>
         <span class="front"></span>
         <span class="seal">♥</span>
       </button>
 
-      <p id="letterHint" class="sub">
-        Tap the envelope to open
-      </p>
+      <p class="sub" id="letterHint">Tap the envelope to open</p>
 
       <div class="sheet" id="sheet">
         <div class="lined">
-          <div id="letterText"></div>
-          <div id="signature" class="sig"></div>
+          <p id="letterText"></p>
+          <p class="sig" id="signature"></p>
         </div>
       </div>
 
@@ -105,63 +88,42 @@
 
 
     <!-- FINALE SECTION -->
-    <section class="sec" id="finale">
+    <section class="sec reveal" id="finale">
 
-      <div class="reveal">
-        <div class="kicker">One last thing...</div>
+      <p class="kicker">One last thing...</p>
+      <h2 class="big">Happy Birthday ♡</h2>
 
-        <h2 class="big">Happy Birthday ♡</h2>
+      <p id="finalText"></p>
 
-        <p id="finalText"></p>
-
-        <button class="btn" id="replay">
-          Relive The Surprise ♡
-        </button>
-      </div>
+      <button class="btn" id="replay">Relive the Surprise ♡</button>
 
     </section>
 
-
-    <!-- MUSIC PLAYER -->
-    <div class="player">
-
-      <button id="playBtn" aria-label="Play music" type="button">
-        ▶
-      </button>
-
-      <span id="musicLabel">Our little song ♡</span>
-
-      <button id="muteBtn" aria-label="Mute music" type="button">
-        🔊
-      </button>
-
-    </div>
-
-    <audio id="audio" loop preload="none">
-      <source src="music/birthday-song.mp3" type="audio/mpeg">
-    </audio>
-
   </main>
+
+
+  <!-- MUSIC PLAYER -->
+  <div class="player">
+    <button id="playBtn" aria-label="Play music">▶</button>
+    <button id="muteBtn" aria-label="Mute music">🔊</button>
+    <span id="musicLabel">Our special song ♡</span>
+  </div>
+
+  <audio id="audio" src="music/birthday-song.mp3" preload="none"></audio>
 
 
   <!-- PHOTO LIGHTBOX -->
   <div class="lb" id="lb">
 
-    <button class="lbx" id="lbClose" aria-label="Close" type="button">
-      ×
-    </button>
+    <button class="lbx" id="lbClose" aria-label="Close">×</button>
 
-    <button class="lbn l" id="lbPrev" aria-label="Previous photo" type="button">
-      ‹
-    </button>
+    <button class="lbn l" id="lbPrev" aria-label="Previous photo">‹</button>
 
     <figure>
       <div id="lbMedia"></div>
     </figure>
 
-    <button class="lbn r" id="lbNext" aria-label="Next photo" type="button">
-      ›
-    </button>
+    <button class="lbn r" id="lbNext" aria-label="Next photo">›</button>
 
   </div>
 
