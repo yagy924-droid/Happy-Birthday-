@@ -8,20 +8,17 @@ const CONFIG = {
     "Take your time. Today is all about you."
   ],
   storySign: "– Your Name ♡",
-  photos: [ // photos/photo1.jpg … photo12.jpg (add more lines for more photos)
-    { src: "photos/photo1.jpg" },
-    { src: "photos/photo2.jpg" },
-    { src: "photos/photo3.jpg" },
-    { src: "photos/photo4.jpg" },
-    { src: "photos/photo5.jpg" },
-    { src: "photos/photo6.jpg" },
-    { src: "photos/photo7.jpg" },
-    { src: "photos/photo8.jpg" },
-    { src: "photos/photo9.jpg" },
-    { src: "photos/photo10.jpg" },
-    { src: "photos/photo11.jpg" },
-    { src: "photos/photo12.jpg" }
-  ],
+  photos: [
+  { src: "photos/photo1.jpg" },
+  { src: "photos/photo2.jpg" },
+  { src: "photos/photo3.jpg" },
+  { src: "photos/photo4.jpg" },
+  { src: "photos/photo5.jpg" },
+  { src: "photos/photo6.jpg" },
+  { src: "photos/photo7.jpg" },
+  { src: "photos/photo8.jpg" },
+  { src: "photos/photo9.jpg" }
+],
   letter: "My dearest,\n\nI never know how to say everything I feel out loud, so I wrote it here.\n\nThank you for being patient with me, for laughing at my jokes, and for making ordinary days feel like little celebrations.\n\nReplace this with your own heartfelt words. Write as if she is sitting right beside you.\n\nHappy birthday, my love.",
   signature: "Forever yours, Your Name ♡",
   finale: "You are my favourite person, my safest place, my happiest thought.\nI love you more than this little scrapbook could ever say."
