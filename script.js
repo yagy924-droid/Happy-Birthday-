@@ -37,7 +37,10 @@ meraaaa me bss aapka hu bss aapka and hmesa bss aapka rhu ga mwahhhhhhhhhhhhhhhh
 
   signature: "Forever yours ❤️",
 
-  finale: "You are my favourite person, my bbygirl,\nmy little girl,my world.\nI love you more than anything more than anyone\nmy cute little Princess mwahhhhhh."
+  finale: `You are my favourite person, my bbygirl,
+my little girl,my world.
+I love you more than anything more than anyone
+my cute little Princess mwahhhhhh.`
 };
 
 
@@ -258,7 +261,7 @@ meraaaa me bss aapka hu bss aapka and hmesa bss aapka rhu ga mwahhhhhhhhhhhhhhhh
 
   const au = $('#audio');
   const pb = $('#playBtn');
-  const mb = $('#muteBtn);
+  const mb = $('#muteBtn');
   const ml = $('#musicLabel');
 
   au.volume = .6;
