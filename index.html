@@ -12,7 +12,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body class="locked">
@@ -67,11 +66,7 @@
     <!-- LETTER SECTION -->
     <section class="sec reveal">
 
-      <p class="kicker">A little letter for you</p>
-
-      <h2>Words From My Heart</h2>
-
-      <p class="sub">Something special is waiting inside ♡</p>
+      <h2>A letter for you, my love ♡</h2>
 
       <button class="env" id="letterEnv" aria-label="Open your letter">
         <span class="flap"></span>
@@ -80,7 +75,8 @@
         <span class="seal">♥</span>
       </button>
 
-      <p class="sub" id="letterHint">Tap the envelope to open</p>
+      <!-- Kept for JavaScript compatibility, but hidden -->
+      <p class="sub" id="letterHint" hidden></p>
 
       <div class="sheet" id="sheet">
         <div class="lined">
@@ -142,7 +138,7 @@
   <canvas id="confetti"></canvas>
 
 
-  <!-- JAVASCRIPT: CACHE UPDATE -->
+  <!-- JAVASCRIPT -->
   <script src="script.js?v=2"></script>
 
 </body>
